@@ -1,0 +1,6 @@
+<resources>
+    <style name="Theme.MJPhoneMic" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#58A6FF</item>
+        <item name="android:windowBackground">#141821</item>
+    </style>
+</resources>
